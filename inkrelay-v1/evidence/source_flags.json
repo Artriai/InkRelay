@@ -1,0 +1,146 @@
+{
+  "0009B_3": {
+    "sample_type": "fragment",
+    "scan_id": "20250718080859",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9997622039027352,
+    "source_seam_filled_pixels": 107467
+  },
+  "0139_2": {
+    "sample_type": "scroll",
+    "scan_id": "20250720065842",
+    "location": "ESRF Grenoble",
+    "source_registration": "native",
+    "suspected_mesh_disagreement": null,
+    "source_mapping_coverage": null,
+    "source_seam_filled_pixels": null
+  },
+  "0139_4": {
+    "sample_type": "scroll",
+    "scan_id": "20250720065842",
+    "location": "ESRF Grenoble",
+    "source_registration": "native",
+    "suspected_mesh_disagreement": null,
+    "source_mapping_coverage": null,
+    "source_seam_filled_pixels": null
+  },
+  "0139_6": {
+    "sample_type": "scroll",
+    "scan_id": "20250720065842",
+    "location": "ESRF Grenoble",
+    "source_registration": "native",
+    "suspected_mesh_disagreement": null,
+    "source_mapping_coverage": null,
+    "source_seam_filled_pixels": null
+  },
+  "0139_14": {
+    "sample_type": "scroll",
+    "scan_id": "20250720065842",
+    "location": "ESRF Grenoble",
+    "source_registration": "native",
+    "suspected_mesh_disagreement": null,
+    "source_mapping_coverage": null,
+    "source_seam_filled_pixels": null
+  },
+  "0139_29": {
+    "sample_type": "scroll",
+    "scan_id": "20250720065842",
+    "location": "ESRF Grenoble",
+    "source_registration": "native",
+    "suspected_mesh_disagreement": null,
+    "source_mapping_coverage": null,
+    "source_seam_filled_pixels": null
+  },
+  "0500P2_26": {
+    "sample_type": "fragment",
+    "scan_id": "20250508033249",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9998087084663696,
+    "source_seam_filled_pixels": 43616
+  },
+  "0841_0": {
+    "sample_type": "scroll",
+    "scan_id": "20250721195912",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9934216906222696,
+    "source_seam_filled_pixels": 1370275
+  },
+  "0841_1": {
+    "sample_type": "scroll",
+    "scan_id": "20250721195912",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.993467695534526,
+    "source_seam_filled_pixels": 1421419
+  },
+  "0841_2": {
+    "sample_type": "scroll",
+    "scan_id": "20250721195912",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9931224754165391,
+    "source_seam_filled_pixels": 1500365
+  },
+  "1667_0": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9989374814721584,
+    "source_seam_filled_pixels": 788639
+  },
+  "1667_3": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9991019513670681,
+    "source_seam_filled_pixels": 814150
+  },
+  "1667_4": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": true,
+    "source_mapping_coverage": 0.9234820402664257,
+    "source_seam_filled_pixels": 42356827
+  },
+  "1667_7": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9992323781868724,
+    "source_seam_filled_pixels": 2039257
+  },
+  "1667_15": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.999668202436329,
+    "source_seam_filled_pixels": 934828
+  },
+  "1667_19": {
+    "sample_type": "scroll",
+    "scan_id": "20251204164204",
+    "location": "ESRF Grenoble",
+    "source_registration": "transferred",
+    "suspected_mesh_disagreement": false,
+    "source_mapping_coverage": 0.9991331771775741,
+    "source_seam_filled_pixels": 2059621
+  }
+}

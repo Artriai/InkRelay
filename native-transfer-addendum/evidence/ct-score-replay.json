@@ -1,0 +1,19 @@
+{
+  "verified_windows": 30,
+  "scoreable": 30,
+  "means": {
+    "native": {
+      "best": 0.8745875079890989,
+      "zero": 0.556626942163122
+    },
+    "relay": {
+      "best": 0.8731267455084452,
+      "zero": 0.5588549666469816
+    }
+  },
+  "wins": {
+    "native": 14,
+    "relay": 9
+  },
+  "method": "Independent offline intensity-score replay from actual verified source CT and recorded geometric mappings."
+}

@@ -1,0 +1,61 @@
+{
+  "official": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+  "results": [
+    {
+      "key": "0139_2",
+      "planned_tiles": 49,
+      "all_tiles": 132,
+      "matched_positions": 12845056,
+      "digest": "b0043dcdf4b12b61b3bc3ecbfe0469eca1534fdb78b02b62939c79532f259ef9",
+      "atlas_bytes": 5768224,
+      "atlas_build_seconds": 0.024070725005003624,
+      "legacy_lookup_seconds": 0.49750685803883243,
+      "atlas_lookup_seconds": 0.24636612604081165,
+      "native_raster_seconds": 0.8017389110173099,
+      "lookup_only_speedup": 2.0193801235337774,
+      "step_speedup_including_build_and_raster": 1.211784312822069
+    },
+    {
+      "key": "0139_29",
+      "planned_tiles": 46,
+      "all_tiles": 192,
+      "matched_positions": 11975680,
+      "digest": "b1c5646fb1793c58ffa44995edf9f5e6ebc065f64f521af52f86285cb2020202",
+      "atlas_bytes": 4457984,
+      "atlas_build_seconds": 0.01649118099885527,
+      "legacy_lookup_seconds": 0.4183241849532351,
+      "atlas_lookup_seconds": 0.2259386299556354,
+      "native_raster_seconds": 0.5200557879725238,
+      "lookup_only_speedup": 1.851494740122023,
+      "step_speedup_including_build_and_raster": 1.2306855031049329
+    },
+    {
+      "key": "0841_0",
+      "planned_tiles": 911,
+      "all_tiles": 1102,
+      "matched_positions": 236937216,
+      "digest": "7253d0f387203c6e3010c8284ceb5d8c5ef997176e9a79d50b48b37bdab259b5",
+      "atlas_bytes": 225714800,
+      "atlas_build_seconds": 0.5458110110048437,
+      "legacy_lookup_seconds": 10.590752721342142,
+      "atlas_lookup_seconds": 4.186682723026024,
+      "native_raster_seconds": 10.282105751233757,
+      "lookup_only_speedup": 2.529628687431902,
+      "step_speedup_including_build_and_raster": 1.3901708462527147
+    },
+    {
+      "key": "1667_0",
+      "planned_tiles": 369,
+      "all_tiles": 4650,
+      "matched_positions": 96489984,
+      "digest": "1e8a2b4ebce70ee0bc06e33022f61df733325a2512d5bfaeacc949c2211f5f6d",
+      "atlas_bytes": 46436688,
+      "atlas_build_seconds": 0.2171861929964507,
+      "legacy_lookup_seconds": 4.382155014987802,
+      "atlas_lookup_seconds": 2.68027946712391,
+      "native_raster_seconds": 4.939993196952855,
+      "lookup_only_speedup": 1.63496197644274,
+      "step_speedup_including_build_and_raster": 1.1894350429064806
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "zarr_implementation": "3.4.2",
+  "label_sets": [
+    {
+      "flat_yx_digest": "d5930038c583278508b578cba56cdf99afeaab2a1d3948ddbb6789668ad7bc19",
+      "matches_direct_official_transfer_array": null,
+      "key": "1667_0",
+      "shape": [
+        38182,
+        31587
+      ],
+      "planes": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "plane_nonzero": [
+        7102132,
+        25799911,
+        6176880
+      ],
+      "nonzero_any": 25801766,
+      "nonzero_tiles": 171,
+      "digest": "c520788e1bdaa66daf27ba1106fd88e1432fa6453e8d52e97e5fbbf720860e89"
+    }
+  ],
+  "dense_bit_exact": true
+}

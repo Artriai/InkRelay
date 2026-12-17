@@ -1,0 +1,26 @@
+{
+  "native_crop_counts_replayed": {
+    "train": {
+      "patches": 4,
+      "positive": 16852,
+      "negative": 40140,
+      "ignored": 8544
+    },
+    "validation": {
+      "patches": 5,
+      "positive": 24679,
+      "negative": 56246,
+      "ignored": 995
+    }
+  },
+  "separate_specimens": {
+    "train": [
+      "PHerc1667"
+    ],
+    "validation": [
+      "PHerc0841"
+    ]
+  },
+  "assets_verified": 27,
+  "performed_new_native_inference": false
+}

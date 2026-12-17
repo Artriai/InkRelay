@@ -1,0 +1,226 @@
+{
+  "totals": {
+    "old_supervision": 652152256,
+    "supervision": 656728328,
+    "supervised_ink": 156822357,
+    "inherited_validation": 179553015,
+    "candidate": 434753807,
+    "positive_candidate": 105546099
+  },
+  "sets": [
+    {
+      "key": "0009B_3",
+      "old_supervision": 44309156,
+      "supervision": 44163369,
+      "supervised_ink": 9848873,
+      "inherited_validation": 12546737,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 31616632,
+      "positive_candidate": 7005478
+    },
+    {
+      "key": "0139_2",
+      "old_supervision": 1071121,
+      "supervision": 1064050,
+      "supervised_ink": 331257,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 1064050,
+      "positive_candidate": 331257
+    },
+    {
+      "key": "0139_4",
+      "old_supervision": 1629734,
+      "supervision": 1613095,
+      "supervised_ink": 707931,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 1613095,
+      "positive_candidate": 707931
+    },
+    {
+      "key": "0139_6",
+      "old_supervision": 576220,
+      "supervision": 568962,
+      "supervised_ink": 179785,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 568962,
+      "positive_candidate": 179785
+    },
+    {
+      "key": "0139_14",
+      "old_supervision": 555629,
+      "supervision": 547062,
+      "supervised_ink": 227244,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 547062,
+      "positive_candidate": 227244
+    },
+    {
+      "key": "0139_29",
+      "old_supervision": 1190307,
+      "supervision": 1167728,
+      "supervised_ink": 443448,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 1167728,
+      "positive_candidate": 443448
+    },
+    {
+      "key": "0500P2_26",
+      "old_supervision": 45291573,
+      "supervision": 45424763,
+      "supervised_ink": 9674074,
+      "inherited_validation": 45424763,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 0,
+      "positive_candidate": 0
+    },
+    {
+      "key": "0841_0",
+      "old_supervision": 19440069,
+      "supervision": 19401997,
+      "supervised_ink": 4394679,
+      "inherited_validation": 19401997,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 0,
+      "positive_candidate": 0
+    },
+    {
+      "key": "0841_1",
+      "old_supervision": 24334267,
+      "supervision": 24248037,
+      "supervised_ink": 5381311,
+      "inherited_validation": 24248037,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 0,
+      "positive_candidate": 0
+    },
+    {
+      "key": "0841_2",
+      "old_supervision": 14940957,
+      "supervision": 14938775,
+      "supervised_ink": 4832501,
+      "inherited_validation": 14938775,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 0,
+      "positive_candidate": 0
+    },
+    {
+      "key": "1667_0",
+      "old_supervision": 25442627,
+      "supervision": 25718494,
+      "supervised_ink": 7085567,
+      "inherited_validation": 6153448,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 19565046,
+      "positive_candidate": 5679147
+    },
+    {
+      "key": "1667_3",
+      "old_supervision": 19895207,
+      "supervision": 20145182,
+      "supervised_ink": 5299329,
+      "inherited_validation": 6486597,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 13658585,
+      "positive_candidate": 3686728
+    },
+    {
+      "key": "1667_4",
+      "old_supervision": 51502655,
+      "supervision": 51984106,
+      "supervised_ink": 12506853,
+      "inherited_validation": 9562600,
+      "has_validation": true,
+      "source_flagged": true,
+      "candidate": 0,
+      "positive_candidate": 0
+    },
+    {
+      "key": "1667_7",
+      "old_supervision": 252744550,
+      "supervision": 255098039,
+      "supervised_ink": 57089162,
+      "inherited_validation": 31254307,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 223843732,
+      "positive_candidate": 50446374
+    },
+    {
+      "key": "1667_15",
+      "old_supervision": 53581425,
+      "supervision": 54145818,
+      "supervised_ink": 16147565,
+      "inherited_validation": 0,
+      "has_validation": false,
+      "source_flagged": false,
+      "candidate": 54145818,
+      "positive_candidate": 16147565
+    },
+    {
+      "key": "1667_19",
+      "old_supervision": 95646759,
+      "supervision": 96498851,
+      "supervised_ink": 22672778,
+      "inherited_validation": 9535754,
+      "has_validation": true,
+      "source_flagged": false,
+      "candidate": 86963097,
+      "positive_candidate": 20691142
+    }
+  ],
+  "all": {
+    "ct_windows": 96,
+    "ct_means": {
+      "resize": 0.19017294864870388,
+      "affine": 0.6791413324957883,
+      "relay": 0.8796449767429061
+    },
+    "prediction_segments": 6,
+    "eligible_proxy_sites": 7793991,
+    "paired_proxy_sites": 7767621,
+    "macro_auc": {
+      "original": 0.9175992296002086,
+      "identity": 0.7666449260577194,
+      "resize": 0.9077786089415197,
+      "affine": 0.9158460061319718,
+      "relay": 0.9159725014724484,
+      "export": 0.9157815233082144
+    }
+  },
+  "unflagged": {
+    "ct_windows": 90,
+    "ct_means": {
+      "resize": 0.20070030365819946,
+      "affine": 0.6913625798914712,
+      "relay": 0.8847675345478894
+    },
+    "prediction_segments": 5,
+    "eligible_proxy_sites": 6989296,
+    "paired_proxy_sites": 6966114,
+    "macro_auc": {
+      "original": 0.9225104006813666,
+      "identity": 0.7598392486380042,
+      "resize": 0.9125561609734038,
+      "affine": 0.9200014840142264,
+      "relay": 0.9201569962183115,
+      "export": 0.9199652171749069
+    }
+  }
+}

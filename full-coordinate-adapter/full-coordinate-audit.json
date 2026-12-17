@@ -1,0 +1,359 @@
+{
+  "upstream_pin": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+  "native_backend": "vc_reader.reader.zarr_group",
+  "model_steps": 0,
+  "format": "full XY extent, virtual 65-depth labels, real supplied CT windows in full chart coordinates",
+  "raw_ct_materialized_patches": 9,
+  "automatic_discovery_used": false,
+  "guard_negative_duplicate_specimen": true,
+  "isolation": {
+    "training_patches": 4,
+    "validation_patches": 5,
+    "training_scrolls": [
+      "PHerc1667"
+    ],
+    "validation_scrolls": [
+      "PHerc0841"
+    ],
+    "validation_segments": [
+      "1:0841_0"
+    ],
+    "shared_assets": 0
+  },
+  "depth_shift_controls": [
+    {
+      "id": "1667_0_t2_00",
+      "offset": -1,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 8
+    },
+    {
+      "id": "1667_0_t2_00",
+      "offset": 0,
+      "rng_offset_if_enabled": 0,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "1667_0_t2_00",
+      "offset": 1,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 6
+    },
+    {
+      "id": "1667_0_t2_01",
+      "offset": -1,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 8
+    },
+    {
+      "id": "1667_0_t2_01",
+      "offset": 0,
+      "rng_offset_if_enabled": 0,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "1667_0_t2_01",
+      "offset": 1,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 6
+    },
+    {
+      "id": "1667_0_t2_02",
+      "offset": -1,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 8
+    },
+    {
+      "id": "1667_0_t2_02",
+      "offset": 0,
+      "rng_offset_if_enabled": 0,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "1667_0_t2_02",
+      "offset": 1,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 6
+    },
+    {
+      "id": "1667_0_t2_03",
+      "offset": -1,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 8
+    },
+    {
+      "id": "1667_0_t2_03",
+      "offset": 0,
+      "rng_offset_if_enabled": 0,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "1667_0_t2_03",
+      "offset": 1,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 6
+    },
+    {
+      "id": "0841_0_t2_00",
+      "offset": 0,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_00",
+      "offset": 0,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_01",
+      "offset": 0,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_01",
+      "offset": 0,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_02",
+      "offset": 0,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_02",
+      "offset": 0,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_03",
+      "offset": 0,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_03",
+      "offset": 0,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_04",
+      "offset": 0,
+      "rng_offset_if_enabled": -1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    },
+    {
+      "id": "0841_0_t2_04",
+      "offset": 0,
+      "rng_offset_if_enabled": 1,
+      "actual_depth": 15,
+      "center_tensor_plane": 7
+    }
+  ],
+  "conversion": [
+    {
+      "key": "1667_0",
+      "shape": [
+        65,
+        38182,
+        31587
+      ],
+      "center_label_plane": 32,
+      "validation_only": false,
+      "physical_label_payload_bytes": 562987,
+      "logical_label_slots": 235180692630,
+      "raw_ink_and_inherited_validation_bytes_reused": true,
+      "supervision_policy": "trusted AND NOT inherited_validation",
+      "planes": {
+        "inklabels": {
+          "nonzero": 7102132,
+          "copied_compressed_chunks": 86,
+          "rewritten_chunks": 0,
+          "original_compressed_bytes_copied": 214271
+        },
+        "supervision_mask": {
+          "nonzero": 19623031,
+          "copied_compressed_chunks": 129,
+          "rewritten_chunks": 6,
+          "original_compressed_bytes_copied": 245703
+        },
+        "validation_mask": {
+          "nonzero": 6176880,
+          "copied_compressed_chunks": 42,
+          "rewritten_chunks": 0,
+          "original_compressed_bytes_copied": 85931
+        }
+      }
+    },
+    {
+      "key": "0841_0",
+      "shape": [
+        65,
+        14655,
+        19098
+      ],
+      "center_label_plane": 32,
+      "validation_only": true,
+      "physical_label_payload_bytes": 1489089,
+      "logical_label_slots": 54576832050,
+      "raw_ink_and_inherited_validation_bytes_reused": true,
+      "supervision_policy": "trusted AND inherited_validation",
+      "planes": {
+        "inklabels": {
+          "nonzero": 4458529,
+          "copied_compressed_chunks": 56,
+          "rewritten_chunks": 0,
+          "original_compressed_bytes_copied": 143674
+        },
+        "supervision_mask": {
+          "nonzero": 19411859,
+          "copied_compressed_chunks": 106,
+          "rewritten_chunks": 0,
+          "original_compressed_bytes_copied": 191268
+        },
+        "validation_mask": {
+          "nonzero": 208663284,
+          "copied_compressed_chunks": 861,
+          "rewritten_chunks": 0,
+          "original_compressed_bytes_copied": 1153265
+        }
+      }
+    }
+  ],
+  "validated_windows": [
+    {
+      "id": "1667_0_t2_00",
+      "scene_origin": [
+        46,
+        19200,
+        19456
+      ],
+      "side": "train",
+      "positive": 3052,
+      "negative": 13332,
+      "ignored": 0
+    },
+    {
+      "id": "1667_0_t2_01",
+      "scene_origin": [
+        46,
+        7168,
+        7808
+      ],
+      "side": "train",
+      "positive": 1348,
+      "negative": 15036,
+      "ignored": 0
+    },
+    {
+      "id": "1667_0_t2_02",
+      "scene_origin": [
+        46,
+        7040,
+        28800
+      ],
+      "side": "train",
+      "positive": 3881,
+      "negative": 3959,
+      "ignored": 8544
+    },
+    {
+      "id": "1667_0_t2_03",
+      "scene_origin": [
+        46,
+        27776,
+        7168
+      ],
+      "side": "train",
+      "positive": 8571,
+      "negative": 7813,
+      "ignored": 0
+    },
+    {
+      "id": "0841_0_t2_00",
+      "scene_origin": [
+        46,
+        5504,
+        8576
+      ],
+      "side": "validation",
+      "positive": 4417,
+      "negative": 11967,
+      "ignored": 0
+    },
+    {
+      "id": "0841_0_t2_01",
+      "scene_origin": [
+        46,
+        7936,
+        4864
+      ],
+      "side": "validation",
+      "positive": 12017,
+      "negative": 4367,
+      "ignored": 0
+    },
+    {
+      "id": "0841_0_t2_02",
+      "scene_origin": [
+        46,
+        1536,
+        9984
+      ],
+      "side": "validation",
+      "positive": 1319,
+      "negative": 15065,
+      "ignored": 0
+    },
+    {
+      "id": "0841_0_t2_03",
+      "scene_origin": [
+        46,
+        6400,
+        12416
+      ],
+      "side": "validation",
+      "positive": 1712,
+      "negative": 13677,
+      "ignored": 995
+    },
+    {
+      "id": "0841_0_t2_04",
+      "scene_origin": [
+        46,
+        4864,
+        10624
+      ],
+      "side": "validation",
+      "positive": 5214,
+      "negative": 11170,
+      "ignored": 0
+    }
+  ]
+}

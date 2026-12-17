@@ -1,0 +1,87 @@
+{
+  "key": "0139_2",
+  "upstream": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+  "source_shape": [
+    5820,
+    5240
+  ],
+  "target_shape": [
+    5801,
+    5227
+  ],
+  "threshold_um": 144.42929312610627,
+  "full_pixels": 30321827,
+  "active_source_pixels": 1133250,
+  "official_full_labels_sha256": "aa823caa3d164c7b367fb2174f4352a062d0bbe41fda95207e7dd2ec4341e607",
+  "official_full_validity_sha256": "32c1660e81198dd58157678a6f77e0e3a42c0099533e7bb020c9b6f876786000",
+  "matched_windows": [
+    {
+      "window": 0,
+      "yx_bounds": [
+        917,
+        965,
+        686,
+        734
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    },
+    {
+      "window": 1,
+      "yx_bounds": [
+        1005,
+        1053,
+        1149,
+        1197
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    },
+    {
+      "window": 2,
+      "yx_bounds": [
+        1874,
+        1922,
+        1656,
+        1704
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    },
+    {
+      "window": 3,
+      "yx_bounds": [
+        2448,
+        2496,
+        734,
+        782
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    },
+    {
+      "window": 4,
+      "yx_bounds": [
+        2536,
+        2584,
+        630,
+        678
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    },
+    {
+      "window": 5,
+      "yx_bounds": [
+        3050,
+        3098,
+        2370,
+        2418
+      ],
+      "label_bytes": 2304,
+      "validity_bytes": 2304
+    }
+  ],
+  "matched_label_bytes": 13824,
+  "matched_validity_bytes": 13824
+}

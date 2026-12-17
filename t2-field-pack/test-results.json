@@ -1,0 +1,78 @@
+{
+  "upstream_commit": "1bb4619d1ddb07a5a494f093882b297ccee92a65",
+  "upstream_loader_file_sha256": "3da79e5bafbb565c64d9204a9ad6d40e5bb2742f9a8c9e05d8f4c800c2f01dba",
+  "python": "3.12.16",
+  "torch": "2.12.1+cpu",
+  "zarr": "3.4.2",
+  "cuda": false,
+  "real_ct_label_patches": 39,
+  "per_specimen_guard_succeeded": true,
+  "duplicate_specimen_negative_test": true,
+  "official_isolation": {
+    "training_patches": 24,
+    "validation_patches": 15,
+    "training_scrolls": [
+      "PHerc0009B",
+      "PHerc1667"
+    ],
+    "validation_scrolls": [
+      "PHerc0841"
+    ],
+    "validation_segments": [
+      "1:0841_0_t2_00",
+      "1:0841_0_t2_01",
+      "1:0841_0_t2_02",
+      "1:0841_0_t2_03",
+      "1:0841_0_t2_04",
+      "1:0841_1_t2_00",
+      "1:0841_1_t2_01",
+      "1:0841_1_t2_02",
+      "1:0841_1_t2_03",
+      "1:0841_1_t2_04",
+      "1:0841_2_t2_00",
+      "1:0841_2_t2_01",
+      "1:0841_2_t2_02",
+      "1:0841_2_t2_03",
+      "1:0841_2_t2_04"
+    ],
+    "shared_assets": 0
+  },
+  "official_data_splits": {
+    "train": {
+      "patches": 24,
+      "positive": 113754,
+      "negative": 249032,
+      "ignored": 30430,
+      "by_specimen": {
+        "PHerc0009B": {
+          "patches": 4,
+          "positive": 29179,
+          "negative": 36357,
+          "ignored": 0
+        },
+        "PHerc1667": {
+          "patches": 20,
+          "positive": 84575,
+          "negative": 212675,
+          "ignored": 30430
+        }
+      }
+    },
+    "validation": {
+      "patches": 15,
+      "positive": 59740,
+      "negative": 176784,
+      "ignored": 9236,
+      "by_specimen": {
+        "PHerc0841": {
+          "patches": 15,
+          "positive": 59740,
+          "negative": 176784,
+          "ignored": 9236
+        }
+      }
+    }
+  },
+  "train_validation_image_overlap_across_specimens": 0,
+  "model_steps": 0
+}

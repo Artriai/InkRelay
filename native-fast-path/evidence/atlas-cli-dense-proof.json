@@ -1,0 +1,48 @@
+{
+  "zarr_implementation": "3.4.2",
+  "label_sets": [
+    {
+      "flat_yx_digest": "aa823caa3d164c7b367fb2174f4352a062d0bbe41fda95207e7dd2ec4341e607",
+      "matches_direct_official_transfer_array": true,
+      "key": "0139_2",
+      "shape": [
+        5801,
+        5227
+      ],
+      "planes": [
+        "inklabels",
+        "supervision"
+      ],
+      "plane_nonzero": [
+        394276,
+        1065472
+      ],
+      "nonzero_any": 1127482,
+      "nonzero_tiles": 21,
+      "digest": "82395835410bd4e133721cc3c83d1b53fc51c08c521dccd50feea79cff407689"
+    },
+    {
+      "flat_yx_digest": "bcf0d09b349c8e0eae09fc2871cbd350796abdf800b1d65ac133b760152f4eae",
+      "matches_direct_official_transfer_array": null,
+      "key": "0841_0",
+      "shape": [
+        14655,
+        19098
+      ],
+      "planes": [
+        "inklabels",
+        "supervision",
+        "validation"
+      ],
+      "plane_nonzero": [
+        4458529,
+        19411859,
+        208663284
+      ],
+      "nonzero_any": 208663284,
+      "nonzero_tiles": 861,
+      "digest": "377ae72631454a9fe65f8ea26388b722be89b5566184e3c65f4a55357717eba9"
+    }
+  ],
+  "dense_bit_exact": true
+}

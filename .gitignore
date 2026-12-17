@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
+rebuilt/
+source-labels/
+placement-test/
+bridge-run/
+new-labels/
+reproduced/
+reproduced-results/
+cache/
+official-inputs/
+*.so
+*.o

@@ -1,0 +1,114 @@
+{
+  "upstream": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+  "matched_step": "warm native raster and packed categorical read and population count, without shared map preparation or export",
+  "records": [
+    {
+      "key": "0139_2",
+      "attempts": [
+        {
+          "order": [
+            "dense",
+            "sparse"
+          ],
+          "dense_seconds": 2.2355670699907932,
+          "sparse_seconds": 1.1292233150015818,
+          "pixel_count": 1127482
+        },
+        {
+          "order": [
+            "sparse",
+            "dense"
+          ],
+          "dense_seconds": 2.3555776690045604,
+          "sparse_seconds": 1.0478299650130793,
+          "pixel_count": 1127482
+        },
+        {
+          "order": [
+            "dense",
+            "sparse"
+          ],
+          "dense_seconds": 2.572737712005619,
+          "sparse_seconds": 1.1125574320030864,
+          "pixel_count": 1127482
+        }
+      ],
+      "median_seconds": {
+        "dense": 2.3555776690045604,
+        "sparse": 1.1125574320030864
+      },
+      "map_preparation_seconds": 2.533879775000969,
+      "plan_seconds": 0.005845377003424801,
+      "speedup_matched_step_including_plan": 2.1061979190637445
+    },
+    {
+      "key": "0139_29",
+      "attempts": [
+        {
+          "order": [
+            "dense",
+            "sparse"
+          ],
+          "dense_seconds": 4.14106873300625,
+          "sparse_seconds": 1.273525858996436,
+          "pixel_count": 1191116
+        },
+        {
+          "order": [
+            "sparse",
+            "dense"
+          ],
+          "dense_seconds": 3.7897047540027415,
+          "sparse_seconds": 1.1168209580064286,
+          "pixel_count": 1191116
+        },
+        {
+          "order": [
+            "dense",
+            "sparse"
+          ],
+          "dense_seconds": 3.7893828859960195,
+          "sparse_seconds": 1.0127793790015858,
+          "pixel_count": 1191116
+        }
+      ],
+      "median_seconds": {
+        "dense": 3.7897047540027415,
+        "sparse": 1.1168209580064286
+      },
+      "map_preparation_seconds": 3.119554081989918,
+      "plan_seconds": 0.00983306800480932,
+      "speedup_matched_step_including_plan": 3.3636810116586235
+    },
+    {
+      "key": "0841_0",
+      "attempts": [
+        {
+          "order": [
+            "dense",
+            "sparse"
+          ],
+          "dense_seconds": 24.095484210003633,
+          "sparse_seconds": 24.92942780199519,
+          "pixel_count": 208663284
+        },
+        {
+          "order": [
+            "sparse",
+            "dense"
+          ],
+          "dense_seconds": 27.16482531899237,
+          "sparse_seconds": 26.32814813699224,
+          "pixel_count": 208663284
+        }
+      ],
+      "median_seconds": {
+        "dense": 25.630154764498002,
+        "sparse": 25.628787969493715
+      },
+      "map_preparation_seconds": 2.0258296399988467,
+      "plan_seconds": 0.04270893499779049,
+      "speedup_matched_step_including_plan": 0.9983895703414837
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "whole_label_storage_verified": true,
+  "arrays": [
+    {
+      "sample": "PHerc1667",
+      "key": "1667_0",
+      "nonzero_by_role": {
+        "inklabels": 7102132,
+        "supervision_mask": 19623031,
+        "validation_mask": 6176880
+      },
+      "unchanged_raw_ink_and_validation_chunks": 128,
+      "all_stored_tiles_checked": true,
+      "missing_depth_value": 0
+    },
+    {
+      "sample": "PHerc0841",
+      "key": "0841_0",
+      "nonzero_by_role": {
+        "inklabels": 4458529,
+        "supervision_mask": 19411859,
+        "validation_mask": 208663284
+      },
+      "unchanged_raw_ink_and_validation_chunks": 917,
+      "all_stored_tiles_checked": true,
+      "missing_depth_value": 0
+    }
+  ],
+  "zarr": "3.4.2"
+}

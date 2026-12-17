@@ -1,0 +1,174 @@
+{
+  "base": "https://deb.debian.org/debian/",
+  "index_sha256": "be3d7d96a040eda0505c1808cccc67f183bbc05dff0842c50f88e6c396557412",
+  "packages": {
+    "libboost1.83-dev": {
+      "Package": "libboost1.83-dev",
+      "Architecture": "amd64",
+      "Version": "1.83.0-4.2",
+      "Filename": "pool/main/b/boost1.83/libboost1.83-dev_1.83.0-4.2_amd64.deb",
+      "Size": "10588968",
+      "SHA256": "1f11fc6fb2ffe9378a0f0ebc8f2fd9223fb958b4a40bb9381c67a8857d947ca3"
+    },
+    "libblosc-dev": {
+      "Package": "libblosc-dev",
+      "Architecture": "amd64",
+      "Version": "1.21.5+ds-1+b2",
+      "Filename": "pool/main/c/c-blosc/libblosc-dev_1.21.5+ds-1+b2_amd64.deb",
+      "Size": "61492",
+      "SHA256": "38d70a708aa65af1b8fd6773ca5014a7c144826b6a26959450d5e3b1b372399a"
+    },
+    "libblosc1": {
+      "Package": "libblosc1",
+      "Architecture": "amd64",
+      "Version": "1.21.5+ds-1+b2",
+      "Filename": "pool/main/c/c-blosc/libblosc1_1.21.5+ds-1+b2_amd64.deb",
+      "Size": "49500",
+      "SHA256": "a3365501d67ef4fcb603d6304504636abe5f14eb547f0846bc0c081e9e9a6184"
+    },
+    "libblosc2-4": {
+      "Package": "libblosc2-4",
+      "Architecture": "amd64",
+      "Version": "2.17.1+ds-1",
+      "Filename": "pool/main/c/c-blosc2/libblosc2-4_2.17.1+ds-1_amd64.deb",
+      "Size": "193400",
+      "SHA256": "8e2e6c67edbc7fd2ca60c11f8bbee4e872242da84f0105170e9cef653ae8faa7"
+    },
+    "libblosc2-dev": {
+      "Package": "libblosc2-dev",
+      "Architecture": "amd64",
+      "Version": "2.17.1+ds-1",
+      "Filename": "pool/main/c/c-blosc2/libblosc2-dev_2.17.1+ds-1_amd64.deb",
+      "Size": "272028",
+      "SHA256": "532684f35b82be9e8f2983a25c8dd1195f82e728e753db85c61488a67a9c56da"
+    },
+    "libconcurrentqueue-dev": {
+      "Package": "libconcurrentqueue-dev",
+      "Architecture": "amd64",
+      "Version": "1.0.4+ds-2",
+      "Filename": "pool/main/c/concurrentqueue/libconcurrentqueue-dev_1.0.4+ds-2_amd64.deb",
+      "Size": "60136",
+      "SHA256": "ec684ae512f96134a755c4576d65e66aa61c63f24a020068c0dd06b12de834cf"
+    },
+    "libjpeg62-turbo": {
+      "Package": "libjpeg62-turbo",
+      "Architecture": "amd64",
+      "Version": "1:2.1.5-4",
+      "Filename": "pool/main/libj/libjpeg-turbo/libjpeg62-turbo_2.1.5-4_amd64.deb",
+      "Size": "168152",
+      "SHA256": "5504299ad0e3c0a9ca9f962a68a650a040db52f9f416a109e74df48d55601d3f"
+    },
+    "libjpeg62-turbo-dev": {
+      "Package": "libjpeg62-turbo-dev",
+      "Architecture": "amd64",
+      "Version": "1:2.1.5-4",
+      "Filename": "pool/main/libj/libjpeg-turbo/libjpeg62-turbo-dev_2.1.5-4_amd64.deb",
+      "Size": "291604",
+      "SHA256": "e687e3c8b24a3aa74974928b8e0b07f6df2442187492d85cbcea7dacd91e3aba"
+    },
+    "libpng-dev": {
+      "Package": "libpng-dev",
+      "Architecture": "amd64",
+      "Version": "1.6.48-1+deb13u6",
+      "Filename": "pool/main/libp/libpng1.6/libpng-dev_1.6.48-1+deb13u6_amd64.deb",
+      "Size": "367276",
+      "SHA256": "c340b3a68d3e494290db3952293cbb64f01a8ea1ac75ae0ac6980a3418782415"
+    },
+    "libpng16-16t64": {
+      "Package": "libpng16-16t64",
+      "Architecture": "amd64",
+      "Version": "1.6.48-1+deb13u6",
+      "Filename": "pool/main/libp/libpng1.6/libpng16-16t64_1.6.48-1+deb13u6_amd64.deb",
+      "Size": "283368",
+      "SHA256": "0f8034d1c2547760430c81e8d87e5d6acd533a3493c80cf76dbecd0343b6773c"
+    },
+    "libzstd-dev": {
+      "Package": "libzstd-dev",
+      "Architecture": "amd64",
+      "Version": "1.5.7+dfsg-1",
+      "Filename": "pool/main/libz/libzstd/libzstd-dev_1.5.7+dfsg-1_amd64.deb",
+      "Size": "371112",
+      "SHA256": "de5f8aabcf4cb5cd1b441495ea4c24838e88ecbb30ae22c032a1b3b68a9d6f1e"
+    },
+    "libzstd1": {
+      "Package": "libzstd1",
+      "Architecture": "amd64",
+      "Version": "1.5.7+dfsg-1",
+      "Filename": "pool/main/libz/libzstd/libzstd1_1.5.7+dfsg-1_amd64.deb",
+      "Size": "303836",
+      "SHA256": "2f6a2aeacfc925eba8b00ac9139bc4bfccf8cacb09eb93de067074b26948eef9"
+    },
+    "liblz4-1": {
+      "Package": "liblz4-1",
+      "Architecture": "amd64",
+      "Version": "1.10.0-4",
+      "Filename": "pool/main/l/lz4/liblz4-1_1.10.0-4_amd64.deb",
+      "Size": "63900",
+      "SHA256": "c31ec4c7c82755a38b2f3fe066fc0c5518cc91a601a268fbcd19bdacb1f22e1e"
+    },
+    "liblz4-dev": {
+      "Package": "liblz4-dev",
+      "Architecture": "amd64",
+      "Version": "1.10.0-4",
+      "Filename": "pool/main/l/lz4/liblz4-dev_1.10.0-4_amd64.deb",
+      "Size": "88404",
+      "SHA256": "b56779767ce81a4648f9b78a5ebce8264f14af2ac28dccd6896eb0402c685b2a"
+    },
+    "nlohmann-json3-dev": {
+      "Package": "nlohmann-json3-dev",
+      "Architecture": "all",
+      "Version": "3.11.3-2.1",
+      "Filename": "pool/main/n/nlohmann-json3/nlohmann-json3-dev_3.11.3-2.1_all.deb",
+      "Size": "261656",
+      "SHA256": "741a6a32f61a14eaf9560ba1814b27da8e78fa3b9bed9e8867ab46316ddf3793"
+    },
+    "libsqlite3-0": {
+      "Package": "libsqlite3-0",
+      "Architecture": "amd64",
+      "Version": "3.46.1-7+deb13u2",
+      "Filename": "pool/main/s/sqlite3/libsqlite3-0_3.46.1-7+deb13u2_amd64.deb",
+      "Size": "914584",
+      "SHA256": "0a459adaffd901109f7811ab65f58e7a957b4907d05539cf3d1184efdcde0468"
+    },
+    "libsqlite3-dev": {
+      "Package": "libsqlite3-dev",
+      "Architecture": "amd64",
+      "Version": "3.46.1-7+deb13u2",
+      "Filename": "pool/main/s/sqlite3/libsqlite3-dev_3.46.1-7+deb13u2_amd64.deb",
+      "Size": "1109400",
+      "SHA256": "56e1945d52292b506c1f0bcb77543fea289ccee857c478dcddded40226e1594d"
+    },
+    "libtiff-dev": {
+      "Package": "libtiff-dev",
+      "Architecture": "amd64",
+      "Version": "4.7.0-3+deb13u3",
+      "Filename": "pool/main/t/tiff/libtiff-dev_4.7.0-3+deb13u3_amd64.deb",
+      "Size": "488456",
+      "SHA256": "06b5847f751423fa8dfe1a05dca9bdf1e6deb51fee254c5d2407ed4e32bb0a17"
+    },
+    "libtiff6": {
+      "Package": "libtiff6",
+      "Architecture": "amd64",
+      "Version": "4.7.0-3+deb13u3",
+      "Filename": "pool/main/t/tiff/libtiff6_4.7.0-3+deb13u3_amd64.deb",
+      "Size": "345492",
+      "SHA256": "6bb2038f36817ae1ee6d33df03917b21835dcc2e0f3e3e80a71390e83c171173"
+    },
+    "libxxhash-dev": {
+      "Package": "libxxhash-dev",
+      "Architecture": "amd64",
+      "Version": "0.8.3-2",
+      "Filename": "pool/main/x/xxhash/libxxhash-dev_0.8.3-2_amd64.deb",
+      "Size": "80960",
+      "SHA256": "c67517ebeb2f66cc4262dc476b4c7decc2b738a6d031e4869ca6bb726a75f645"
+    },
+    "libxxhash0": {
+      "Package": "libxxhash0",
+      "Architecture": "amd64",
+      "Version": "0.8.3-2",
+      "Filename": "pool/main/x/xxhash/libxxhash0_0.8.3-2_amd64.deb",
+      "Size": "27096",
+      "SHA256": "81da7064d56fc044f5db4bb3c1e80ff50a4986dcbbf80d958eeca565b44c157f"
+    }
+  }
+}

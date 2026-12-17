@@ -1,0 +1,42 @@
+{
+  "decision": {
+    "upstream": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+    "type": "native_label_migration",
+    "requested": "auto",
+    "used": "sparse",
+    "target_pixel_fraction_possible": 0.4236240777971591,
+    "auto_gate": 0.6,
+    "target_total_tiles": 132,
+    "tiles_rasterized": 49,
+    "lookup": "chunk-cache-atlas-cap-fallback",
+    "atlas_bytes": 0,
+    "tiles_provably_zero": 83,
+    "seconds_including_export_verification": 3.645209521011566
+  },
+  "dataset": {
+    "sample": "PHerc0139",
+    "segment": "20260317000000",
+    "source_labels": "PHerc0139/segments/20260317000000-w035_2026031718/ink-labels/9.362um-volume-20250728140407/20260918/",
+    "source_render": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407.zarr/",
+    "target_render": "PHerc0139/segments/20260317000000-w035_2026031718/surface-volumes/9.362um-1.2m-113keV-volume-20250728140407-t2.zarr/",
+    "target_shape_yx": [
+      5801,
+      5227
+    ],
+    "planes": [
+      "inklabels",
+      "supervision"
+    ],
+    "target_nonzero_px": [
+      394276,
+      1065472
+    ],
+    "micrometers_per_pixel": 9.362,
+    "candidate_tiles": 49,
+    "official_threshold_um": 144.42929312610627,
+    "method": "Official nearest-triangle UV map and official native CPU rasterizer; no seam fill; conservative zero-label tile pruning",
+    "mapping_validity_not_exported": true,
+    "license": "CC BY-NC 4.0",
+    "verified_stored_chunks": 39
+  }
+}

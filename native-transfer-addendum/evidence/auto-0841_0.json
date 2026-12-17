@@ -1,0 +1,42 @@
+{
+  "decision": {
+    "upstream": "3f7e0de539003b2391d99851cb9a84391cb2dbb9",
+    "type": "native_label_migration",
+    "requested": "auto",
+    "used": "dense",
+    "target_pixel_fraction_possible": 0.846563557915414,
+    "auto_gate": 0.6,
+    "target_total_tiles": 1102,
+    "tiles_rasterized": 1102,
+    "tiles_provably_zero": 191,
+    "seconds_including_export_verification": 30.513414168002782
+  },
+  "dataset": {
+    "sample": "PHerc0841",
+    "segment": "20260221022814",
+    "source_labels": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/ink-labels/2.403um-volume-20260319124803/20260918/",
+    "source_render": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803.zarr/",
+    "target_render": "PHerc0841/segments/20260221022814-auto_grown_20260220174252405/surface-volumes/2.403um-0.22m-77keV-volume-20260319124803-t2.zarr/",
+    "target_shape_yx": [
+      14655,
+      19098
+    ],
+    "planes": [
+      "inklabels",
+      "supervision",
+      "validation"
+    ],
+    "target_nonzero_px": [
+      4458529,
+      19411859,
+      208663284
+    ],
+    "micrometers_per_pixel": 2.403,
+    "candidate_tiles": 1102,
+    "official_threshold_um": 139.8633010482788,
+    "method": "Official nearest-triangle UV map and official native CPU rasterizer; no seam fill; exhaustive rasterization",
+    "mapping_validity_not_exported": true,
+    "license": "CC BY-NC 4.0",
+    "verified_stored_chunks": 1023
+  }
+}

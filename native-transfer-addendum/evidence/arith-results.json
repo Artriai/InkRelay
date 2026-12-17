@@ -1,0 +1,38 @@
+[
+  {
+    "seed": 42,
+    "output_shape": [
+      1097,
+      2432
+    ],
+    "tested_positions": 2667904,
+    "occupied_hits": 85551,
+    "target_tiles": 15,
+    "scheduled_tiles": 3,
+    "no_false_skip": true
+  },
+  {
+    "seed": 99,
+    "output_shape": [
+      1662,
+      2164
+    ],
+    "tested_positions": 3596568,
+    "occupied_hits": 112441,
+    "target_tiles": 20,
+    "scheduled_tiles": 2,
+    "no_false_skip": true
+  },
+  {
+    "seed": 285,
+    "output_shape": [
+      183277,
+      199993
+    ],
+    "tested_positions": 779956,
+    "occupied_hits": 29392,
+    "target_tiles": 139978,
+    "scheduled_tiles": 139773,
+    "no_false_skip": true
+  }
+]
